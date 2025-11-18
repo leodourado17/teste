@@ -1,0 +1,36 @@
+2025-10-27 15:59:10.126 [main] ERROR c.e.k.reserve.ReserveFlowApplication - Erro fatal na aplicação
+org.apache.kafka.streams.errors.ProcessorStateException: Error opening store global-ktable-store at location /tmp/kafka-streams-dev/kafka-reserve-flow-application/global/rocksdb/global-ktable-store
+	at org.apache.kafka.streams.state.internals.RocksDBTimestampedStore.openRocksDB(RocksDBTimestampedStore.java:85)
+	at org.apache.kafka.streams.state.internals.RocksDBStore.openDB(RocksDBStore.java:245)
+	at org.apache.kafka.streams.state.internals.RocksDBStore.init(RocksDBStore.java:166)
+	at org.apache.kafka.streams.state.internals.WrappedStateStore.init(WrappedStateStore.java:71)
+	at org.apache.kafka.streams.state.internals.CachingKeyValueStore.init(CachingKeyValueStore.java:113)
+	at org.apache.kafka.streams.state.internals.WrappedStateStore.init(WrappedStateStore.java:71)
+	at org.apache.kafka.streams.state.internals.MeteredKeyValueStore.lambda$init$3(MeteredKeyValueStore.java:150)
+	at org.apache.kafka.streams.processor.internals.metrics.StreamsMetricsImpl.maybeMeasureLatency(StreamsMetricsImpl.java:872)
+	at org.apache.kafka.streams.state.internals.MeteredKeyValueStore.init(MeteredKeyValueStore.java:150)
+	at org.apache.kafka.streams.processor.internals.GlobalStateManagerImpl.initialize(GlobalStateManagerImpl.java:138)
+	at org.apache.kafka.streams.processor.internals.GlobalStateUpdateTask.initialize(GlobalStateUpdateTask.java:68)
+	at org.apache.kafka.streams.processor.internals.GlobalStreamThread$StateConsumer.initialize(GlobalStreamThread.java:251)
+	at org.apache.kafka.streams.processor.internals.GlobalStreamThread.initialize(GlobalStreamThread.java:397)
+	at org.apache.kafka.streams.processor.internals.GlobalStreamThread.run(GlobalStreamThread.java:286)
+Caused by: org.rocksdb.RocksDBException: Corruption: IO error: No such file or directory: While open a file for random read: /tmp/kafka-streams-dev/kafka-reserve-flow-application/global/rocksdb/global-ktable-store/000014.ldb: No such file or directory in file /tmp/kafka-streams-dev/kafka-reserve-flow-application/global/rocksdb/global-ktable-store/MANIFEST-000074
+	at org.rocksdb.RocksDB.open(Native Method)
+	at org.rocksdb.RocksDB.open(RocksDB.java:307)
+	at org.apache.kafka.streams.state.internals.RocksDBTimestampedStore.openRocksDB(RocksDBTimestampedStore.java:73)
+	... 13 common frames omitted
+2025-10-27 15:59:10.166 [kafka-reserve-flow-application-client-CloseThread] ERROR c.e.k.r.p.ReserveStreamProcessor - Kafka Streams entrou em estado de ERRO!
+2025-10-27 16:22:00.576 [kafka-reserve-flow-application-client-StreamThread-1] ERROR c.e.kafka.reserve.error.ErrorHandler - Esgotadas 3 tentativas para reserva op-016. Enviando para DLQ.
+2025-10-27 16:22:00.578 [kafka-reserve-flow-application-client-StreamThread-1] ERROR c.e.k.r.p.ReserveStreamProcessor - Falha ao processar reserva op-016 após 3 tentativas
+2025-10-27 19:24:57.459 [main] ERROR c.e.k.reserve.ReserveFlowApplication - Erro fatal na aplicação
+org.apache.kafka.streams.errors.StreamsException: Unable to initialize state, this can happen if multiple instances of Kafka Streams are running in the same state directory (current state directory is [/tmp/kafka-streams-dev/kafka-reserve-flow-application]
+	at org.apache.kafka.streams.processor.internals.StateDirectory.initializeProcessId(StateDirectory.java:191)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:882)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:865)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:835)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:817)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:747)
+	at com.example.kafka.reserve.processor.ReserveStreamProcessor.buildTopology(ReserveStreamProcessor.java:189)
+	at com.example.kafka.reserve.ReserveFlowApplication.main(ReserveFlowApplication.java:81)
+2025-10-27 19:25:56.712 [kafka-reserve-flow-application-client-StreamThread-1] ERROR c.e.kafka.reserve.error.ErrorHandler - Esgotadas 3 tentativas para reserva op-017. Enviando para DLQ.
+2025-10-27 19:25:56.713 [kafka-reserve-flow-application-client-StreamThread-1] ERROR c.e.k.r.p.ReserveStreamProcessor - Falha ao processar reserva op-017 após 3 tentativas

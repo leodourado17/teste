@@ -1,0 +1,164 @@
+2025-10-22 17:50:47.442 [com.example.kafka.reserve.GlobalKTableReader.main()] ERROR c.e.kafka.reserve.GlobalKTableReader - Erro fatal na aplicação
+org.apache.kafka.streams.errors.StreamsException: Unable to initialize state, this can happen if multiple instances of Kafka Streams are running in the same state directory (current state directory is [/tmp/kafka-streams-dev/global-ktable-reader]
+	at org.apache.kafka.streams.processor.internals.StateDirectory.initializeProcessId(StateDirectory.java:191)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:882)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:865)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:835)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:817)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:747)
+	at com.example.kafka.reserve.GlobalKTableReader.main(GlobalKTableReader.java:75)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:857)
+2025-10-22 17:54:11.793 [com.example.kafka.reserve.GlobalKTableReader.main()] ERROR c.e.kafka.reserve.GlobalKTableReader - Erro fatal na aplicação
+org.apache.kafka.streams.errors.StreamsException: Unable to initialize state, this can happen if multiple instances of Kafka Streams are running in the same state directory (current state directory is [/tmp/kafka-streams-dev/global-ktable-reader]
+	at org.apache.kafka.streams.processor.internals.StateDirectory.initializeProcessId(StateDirectory.java:191)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:882)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:865)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:835)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:817)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:747)
+	at com.example.kafka.reserve.GlobalKTableReader.main(GlobalKTableReader.java:75)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:857)
+2025-10-22 17:56:46.032 [com.example.kafka.reserve.GlobalKTableReader.main()] ERROR c.e.kafka.reserve.GlobalKTableReader - Erro fatal na aplicação
+org.apache.kafka.streams.errors.StreamsException: Unable to initialize state, this can happen if multiple instances of Kafka Streams are running in the same state directory (current state directory is [/tmp/kafka-streams-dev/global-ktable-reader]
+	at org.apache.kafka.streams.processor.internals.StateDirectory.initializeProcessId(StateDirectory.java:191)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:882)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:865)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:835)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:817)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:747)
+	at com.example.kafka.reserve.GlobalKTableReader.main(GlobalKTableReader.java:75)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:857)
+2025-10-22 17:58:00.660 [com.example.kafka.reserve.GlobalKTableReader.main()] ERROR c.e.kafka.reserve.GlobalKTableReader - Erro fatal na aplicação
+org.apache.kafka.streams.errors.StreamsException: Unable to initialize state, this can happen if multiple instances of Kafka Streams are running in the same state directory (current state directory is [/tmp/kafka-streams-dev/global-ktable-reader]
+	at org.apache.kafka.streams.processor.internals.StateDirectory.initializeProcessId(StateDirectory.java:191)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:882)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:865)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:835)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:817)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:747)
+	at com.example.kafka.reserve.GlobalKTableReader.main(GlobalKTableReader.java:75)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:857)
+2025-10-22 17:58:23.752 [com.example.kafka.reserve.GlobalKTableReader.main()] ERROR c.e.kafka.reserve.GlobalKTableReader - Erro fatal na aplicação
+org.apache.kafka.streams.errors.StreamsException: Unable to initialize state, this can happen if multiple instances of Kafka Streams are running in the same state directory (current state directory is [/tmp/kafka-streams-dev/global-ktable-reader]
+	at org.apache.kafka.streams.processor.internals.StateDirectory.initializeProcessId(StateDirectory.java:191)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:882)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:865)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:835)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:817)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:747)
+	at com.example.kafka.reserve.GlobalKTableReader.main(GlobalKTableReader.java:75)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:857)
+2025-10-22 18:14:57.314 [com.example.kafka.reserve.GlobalKTableReader.main()] ERROR c.e.kafka.reserve.GlobalKTableReader - Erro fatal na aplicação
+org.apache.kafka.streams.errors.StreamsException: Unable to initialize state, this can happen if multiple instances of Kafka Streams are running in the same state directory (current state directory is [/tmp/kafka-streams-dev/global-ktable-reader]
+	at org.apache.kafka.streams.processor.internals.StateDirectory.initializeProcessId(StateDirectory.java:191)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:882)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:865)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:835)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:817)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:747)
+	at com.example.kafka.reserve.GlobalKTableReader.main(GlobalKTableReader.java:75)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:857)
+2025-10-22 18:17:39.243 [com.example.kafka.reserve.GlobalKTableReader.main()] ERROR c.e.kafka.reserve.GlobalKTableReader - Erro fatal na aplicação
+org.apache.kafka.streams.errors.StreamsException: Unable to initialize state, this can happen if multiple instances of Kafka Streams are running in the same state directory (current state directory is [/tmp/kafka-streams-dev/global-ktable-reader]
+	at org.apache.kafka.streams.processor.internals.StateDirectory.initializeProcessId(StateDirectory.java:191)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:882)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:865)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:835)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:817)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:747)
+	at com.example.kafka.reserve.GlobalKTableReader.main(GlobalKTableReader.java:75)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:857)
+2025-10-22 18:18:08.843 [com.example.kafka.reserve.GlobalKTableReader.main()] ERROR c.e.kafka.reserve.GlobalKTableReader - Erro fatal na aplicação
+org.apache.kafka.streams.errors.StreamsException: Unable to initialize state, this can happen if multiple instances of Kafka Streams are running in the same state directory (current state directory is [/tmp/kafka-streams-dev/global-ktable-reader]
+	at org.apache.kafka.streams.processor.internals.StateDirectory.initializeProcessId(StateDirectory.java:191)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:882)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:865)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:835)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:817)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:747)
+	at com.example.kafka.reserve.GlobalKTableReader.main(GlobalKTableReader.java:75)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:857)
+2025-10-22 18:19:51.547 [com.example.kafka.reserve.GlobalKTableReader.main()] ERROR c.e.kafka.reserve.GlobalKTableReader - Erro fatal na aplicação
+org.apache.kafka.streams.errors.StreamsException: Unable to initialize state, this can happen if multiple instances of Kafka Streams are running in the same state directory (current state directory is [/tmp/kafka-streams-dev/global-ktable-reader]
+	at org.apache.kafka.streams.processor.internals.StateDirectory.initializeProcessId(StateDirectory.java:191)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:882)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:865)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:835)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:817)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:747)
+	at com.example.kafka.reserve.GlobalKTableReader.main(GlobalKTableReader.java:75)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:857)
+2025-10-22 18:24:53.394 [main] ERROR c.e.kafka.reserve.GlobalKTableReader - Erro fatal na aplicação
+org.apache.kafka.streams.errors.StreamsException: Unable to initialize state, this can happen if multiple instances of Kafka Streams are running in the same state directory (current state directory is [/tmp/kafka-streams-dev/global-ktable-reader]
+	at org.apache.kafka.streams.processor.internals.StateDirectory.initializeProcessId(StateDirectory.java:191)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:882)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:865)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:835)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:817)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:747)
+	at com.example.kafka.reserve.GlobalKTableReader.main(GlobalKTableReader.java:77)
+2025-10-22 19:08:55.907 [com.example.kafka.reserve.GlobalKTableReader.main()] ERROR c.e.kafka.reserve.GlobalKTableReader - Erro fatal na aplicação
+org.apache.kafka.streams.errors.StreamsException: Unable to initialize state, this can happen if multiple instances of Kafka Streams are running in the same state directory (current state directory is [/tmp/kafka-streams-dev/global-ktable-reader-application]
+	at org.apache.kafka.streams.processor.internals.StateDirectory.initializeProcessId(StateDirectory.java:191)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:882)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:865)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:835)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:817)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:747)
+	at com.example.kafka.reserve.GlobalKTableReader.main(GlobalKTableReader.java:78)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:857)
+2025-10-22 19:09:14.170 [com.example.kafka.reserve.GlobalKTableReader.main()] ERROR c.e.kafka.reserve.GlobalKTableReader - Erro fatal na aplicação
+org.apache.kafka.streams.errors.StreamsException: Unable to initialize state, this can happen if multiple instances of Kafka Streams are running in the same state directory (current state directory is [/tmp/kafka-streams-dev/global-ktable-reader-application]
+	at org.apache.kafka.streams.processor.internals.StateDirectory.initializeProcessId(StateDirectory.java:191)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:882)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:865)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:835)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:817)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:747)
+	at com.example.kafka.reserve.GlobalKTableReader.main(GlobalKTableReader.java:78)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:857)
+2025-10-22 19:20:02.446 [com.example.kafka.reserve.GlobalKTableReader.main()] ERROR c.e.kafka.reserve.GlobalKTableReader - Erro fatal na aplicação
+org.apache.kafka.streams.errors.StreamsException: Unable to initialize state, this can happen if multiple instances of Kafka Streams are running in the same state directory (current state directory is [/tmp/kafka-streams-dev/global-ktable-reader-application]
+	at org.apache.kafka.streams.processor.internals.StateDirectory.initializeProcessId(StateDirectory.java:191)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:882)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:865)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:835)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:817)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:747)
+	at com.example.kafka.reserve.GlobalKTableReader.main(GlobalKTableReader.java:78)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:857)
+2025-10-22 19:23:28.669 [com.example.kafka.reserve.GlobalKTableReader.main()] ERROR c.e.kafka.reserve.GlobalKTableReader - Erro fatal na aplicação
+org.apache.kafka.streams.errors.StreamsException: Unable to initialize state, this can happen if multiple instances of Kafka Streams are running in the same state directory (current state directory is [/tmp/kafka-streams-dev/global-ktable-reader-application]
+	at org.apache.kafka.streams.processor.internals.StateDirectory.initializeProcessId(StateDirectory.java:191)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:882)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:865)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:835)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:817)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:747)
+	at com.example.kafka.reserve.GlobalKTableReader.main(GlobalKTableReader.java:78)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:857)
+2025-10-22 19:58:30.486 [main] ERROR c.e.k.reserve.ReserveFlowApplication - Erro fatal na aplicação
+org.apache.kafka.streams.errors.StreamsException: Unable to initialize state, this can happen if multiple instances of Kafka Streams are running in the same state directory (current state directory is [/tmp/kafka-streams-dev/kafka-reserve-flow-application]
+	at org.apache.kafka.streams.processor.internals.StateDirectory.initializeProcessId(StateDirectory.java:191)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:882)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:865)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:835)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:817)
+	at org.apache.kafka.streams.KafkaStreams.<init>(KafkaStreams.java:747)
+	at com.example.kafka.reserve.processor.ReserveStreamProcessor.buildTopology(ReserveStreamProcessor.java:192)
+	at com.example.kafka.reserve.ReserveFlowApplication.main(ReserveFlowApplication.java:81)
+2025-10-22 20:02:28.172 [kafka-reserve-flow-application-client-StreamThread-1] ERROR c.e.kafka.reserve.error.ErrorHandler - Esgotadas 3 tentativas para reserva op-005. Enviando para DLQ.
+2025-10-22 20:02:28.172 [kafka-reserve-flow-application-client-StreamThread-1] ERROR c.e.k.r.p.ReserveStreamProcessor - Falha ao processar reserva op-005 após 3 tentativas

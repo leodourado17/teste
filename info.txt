@@ -1,0 +1,19 @@
+            logger.info("🎯 CARACTERÍSTICAS DO INTERACTIVE QUERIES:");
+            logger.info("   ✅ Consulta direta ao estado local");
+            logger.info("   ✅ Sem necessidade de streams ou joins");
+            logger.info("   ✅ Ideal para APIs REST ou consultas sob demanda");
+            logger.info("   ✅ Performance excelente (dados em memória)");
+            logger.info("   ✅ Disponível em todas as instâncias da aplicação");
+            logger.info("");
+            
+            logger.info("💡 PRÓXIMOS PASSOS PARA IMPLEMENTAÇÃO REAL:");
+            logger.info("   1. Adicione o import: import org.apache.kafka.streams.state.StoreQueryParameters;");
+            logger.info("   2. Implemente o código acima em um método separado");
+            logger.info("   3. Adicione tratamento de erros específico");
+            logger.info("   4. Configure métricas para monitoramento");
+            logger.info("   5. Teste com dados reais no tópico");
+            logger.info("");
+            
+            logger.info("✅ INTERACTIVE QUERIES CONCEITO DEMONSTRADO!");
+            logger.info("   A GlobalKTable está configurada e pronta para consultas diretas.");
+            logger.info("   Use o código acima para implementar consultas reais.");
